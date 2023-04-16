@@ -1,2 +1,2 @@
-# k-postagging
-Korean POS tagging
+# k-grammatical tagging
+Korean grammatical tagging (POS tagging)

@@ -1,0 +1,17 @@
+form	romanization	gloss	resource	entry_id	category	condition	url
+충분	chungbun	sufficient	Standard Korean Language Dictionary	331451	root	Root of the sufficiency adjective; homographic nouns 331453 and 331454 have different meanings.	https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=331451
+필요	piryo	necessity	Standard Korean Language Dictionary	357335	noun	Nominal entry; independent combinations are evaluated separately from the derived adjective.	https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=357335
+중요	jungyo	importance	Standard Korean Language Dictionary	311437	noun	Distributional restriction: used before some nouns; this does not establish unrestricted case-marked use.	https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=311437
+충분하다	chungbunhada	be sufficient	Standard Korean Language Dictionary	486375	adjective	Relevant sufficiency predicate, distinguished from homographic verb 331455.	https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=486375
+필요하다	piryohada	be necessary	Standard Korean Language Dictionary	503652	adjective	Relevant necessity predicate.	https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=503652
+중요하다	jungyohada	be important	Standard Korean Language Dictionary	484241	adjective	Relevant importance predicate, distinguished from homographic verb 311436.	https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=484241
+심각하다	simgakhada	be serious	Standard Korean Language Dictionary	455714	adjective	Relevant seriousness predicate, distinguished from homographic engraving verb 203574.	https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=455714
+이다	ida	be	Standard Korean Language Dictionary	469673	predicative particle	Affirmative copular use, including attachment to nouns with the suffix 적; not a claim that the assembled eojeol has lexical verb category.	https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=469673
+아니다	anida	be not	Standard Korean Language Dictionary	453924	adjective	Independent descriptive-predicate classification; requires its own context and complement analysis.	https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=453924
+먹다	meokda	eat	Standard Korean Language Dictionary	425031	verb	Lexical eating sense under the verb entry; distinguish auxiliary uses listed in the same entry.	https://kdict.korean.go.kr/standard/search/searchView.do?wordNo=425031
+충분하다	chungbunhada	be sufficient	Supplied Sejong predicate dictionary	va:충분하다:1	va	Full predicate entry; does not determine the shorter base category.	
+필요하다	piryohada	be necessary	Supplied Sejong predicate dictionary	va:필요하다:1	va	Full predicate entry; does not determine the shorter base category.	
+중요하다	jungyohada	be important	Supplied Sejong predicate dictionary	va:중요하다:1	va	Full predicate entry; does not determine the shorter base category.	
+이다	ida	be	Supplied Sejong predicate dictionary	va:이다:1	va	Copular predicate entry; preserve the difference from the Standard Korean Language Dictionary particle classification.	
+아니다	anida	be not	Supplied Sejong predicate dictionary	vv:아니다:1	va	Lexical POS field is va despite the archive-derived vv identifier prefix.	
+먹다	meokda	eat	Supplied Sejong predicate dictionary	vv:먹다:1	vv	Verb entry; the main lexical eating predicate is distinguished from auxiliary interpretations.	

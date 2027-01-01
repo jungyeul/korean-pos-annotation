@@ -1,0 +1,306 @@
+{
+  "corpus_totals": {
+    "GSD": {
+      "sentences": 6339,
+      "words": 80322
+    },
+    "Kaist": {
+      "sentences": 27363,
+      "words": 350090
+    },
+    "PUD": {
+      "sentences": 1000,
+      "words": 16584
+    },
+    "PKT": {
+      "sentences": 5010,
+      "words": 132041
+    }
+  },
+  "three_resource_forms": [
+    "개인적인",
+    "공격적인",
+    "긍정적인",
+    "기록적인",
+    "보수적인",
+    "세계적인",
+    "실질적인",
+    "안정적인",
+    "이상적인",
+    "일반적인",
+    "장기적인",
+    "전반적인",
+    "전형적인",
+    "직접적인",
+    "치명적인",
+    "현대적인"
+  ],
+  "shared_forms": [
+    "개인적인",
+    "공격적인",
+    "긍정적인",
+    "기록적인",
+    "보수적인",
+    "세계적인",
+    "실질적인",
+    "안정적인",
+    "이상적인",
+    "일반적인",
+    "장기적인",
+    "전반적인",
+    "전형적인",
+    "직접적인",
+    "치명적인"
+  ],
+  "shared_modifiers": [
+    {
+      "resource": "GSD",
+      "upos": "ADJ",
+      "deprel": "amod",
+      "count": 26
+    },
+    {
+      "resource": "Kaist",
+      "upos": "VERB",
+      "deprel": "acl",
+      "count": 166
+    },
+    {
+      "resource": "Kaist",
+      "upos": "VERB",
+      "deprel": "ccomp",
+      "count": 11
+    },
+    {
+      "resource": "Kaist",
+      "upos": "VERB",
+      "deprel": "conj",
+      "count": 2
+    },
+    {
+      "resource": "PUD",
+      "upos": "NOUN+AUX",
+      "deprel": "acl:relcl",
+      "count": 20
+    },
+    {
+      "resource": "PUD",
+      "upos": "NOUN+AUX",
+      "deprel": "conj",
+      "count": 1
+    },
+    {
+      "resource": "PKT",
+      "upos": "ADJ",
+      "deprel": "acl",
+      "count": 54
+    }
+  ],
+  "adjective_paradigm": [
+    {
+      "form": "중요하다",
+      "lemma": "중요+하+다",
+      "xpos": "ncps+xsm+ef",
+      "upos": "VERB",
+      "deprel": "conj",
+      "count": 4
+    },
+    {
+      "form": "중요하다",
+      "lemma": "중요+하+다",
+      "xpos": "ncps+xsm+ef",
+      "upos": "VERB",
+      "deprel": "root",
+      "count": 25
+    },
+    {
+      "form": "중요하다",
+      "lemma": "중요하+다",
+      "xpos": "paa+ef",
+      "upos": "ADJ",
+      "deprel": "conj",
+      "count": 4
+    },
+    {
+      "form": "중요하다",
+      "lemma": "중요하+다",
+      "xpos": "paa+ef",
+      "upos": "ADJ",
+      "deprel": "root",
+      "count": 4
+    },
+    {
+      "form": "중요한",
+      "lemma": "중요+하+ㄴ",
+      "xpos": "ncps+xsm+etm",
+      "upos": "VERB",
+      "deprel": "amod",
+      "count": 197
+    },
+    {
+      "form": "중요한",
+      "lemma": "중요+하+ㄴ",
+      "xpos": "ncps+xsm+etm",
+      "upos": "VERB",
+      "deprel": "conj",
+      "count": 4
+    },
+    {
+      "form": "중요한",
+      "lemma": "중요+하+ㄴ",
+      "xpos": "ncps+xsm+etm",
+      "upos": "VERB",
+      "deprel": "root",
+      "count": 4
+    },
+    {
+      "form": "중요한",
+      "lemma": "중요하+ㄴ",
+      "xpos": "paa+etm",
+      "upos": "ADJ",
+      "deprel": "amod",
+      "count": 6
+    }
+  ],
+  "extended_segmentation": [
+    {
+      "citation": "가능하다",
+      "native_pattern": "other",
+      "upos": "ADV",
+      "count": 1
+    },
+    {
+      "citation": "가능하다",
+      "native_pattern": "paa",
+      "upos": "ADJ",
+      "count": 3
+    },
+    {
+      "citation": "가능하다",
+      "native_pattern": "xsm",
+      "upos": "VERB",
+      "count": 96
+    },
+    {
+      "citation": "분명하다",
+      "native_pattern": "paa",
+      "upos": "ADJ",
+      "count": 6
+    },
+    {
+      "citation": "분명하다",
+      "native_pattern": "xsm",
+      "upos": "VERB",
+      "count": 28
+    },
+    {
+      "citation": "분석하다",
+      "native_pattern": "xsv",
+      "upos": "VERB",
+      "count": 6
+    },
+    {
+      "citation": "세계적이다",
+      "native_pattern": "jp",
+      "upos": "VERB",
+      "count": 16
+    },
+    {
+      "citation": "심각하다",
+      "native_pattern": "paa",
+      "upos": "ADJ",
+      "count": 6
+    },
+    {
+      "citation": "심각하다",
+      "native_pattern": "xsm",
+      "upos": "VERB",
+      "count": 33
+    },
+    {
+      "citation": "심각하다",
+      "native_pattern": "xsv",
+      "upos": "VERB",
+      "count": 1
+    },
+    {
+      "citation": "연구하다",
+      "native_pattern": "xsv",
+      "upos": "VERB",
+      "count": 26
+    },
+    {
+      "citation": "일반적이다",
+      "native_pattern": "jp",
+      "upos": "VERB",
+      "count": 37
+    },
+    {
+      "citation": "적절하다",
+      "native_pattern": "paa",
+      "upos": "ADJ",
+      "count": 1
+    },
+    {
+      "citation": "적절하다",
+      "native_pattern": "xsm",
+      "upos": "VERB",
+      "count": 16
+    },
+    {
+      "citation": "전형적이다",
+      "native_pattern": "jp",
+      "upos": "VERB",
+      "count": 22
+    },
+    {
+      "citation": "중요하다",
+      "native_pattern": "paa",
+      "upos": "ADJ",
+      "count": 14
+    },
+    {
+      "citation": "중요하다",
+      "native_pattern": "xsm",
+      "upos": "VERB",
+      "count": 234
+    },
+    {
+      "citation": "충분하다",
+      "native_pattern": "paa",
+      "upos": "ADJ",
+      "count": 8
+    },
+    {
+      "citation": "충분하다",
+      "native_pattern": "xsm",
+      "upos": "VERB",
+      "count": 17
+    },
+    {
+      "citation": "판단하다",
+      "native_pattern": "xsv",
+      "upos": "VERB",
+      "count": 9
+    },
+    {
+      "citation": "필요하다",
+      "native_pattern": "paa",
+      "upos": "ADJ",
+      "count": 3
+    },
+    {
+      "citation": "필요하다",
+      "native_pattern": "xsm",
+      "upos": "VERB",
+      "count": 88
+    },
+    {
+      "citation": "필요하다",
+      "native_pattern": "xsv",
+      "upos": "VERB",
+      "count": 21
+    }
+  ],
+  "extended_total": 692
+}

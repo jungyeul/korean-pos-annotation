@@ -1,0 +1,9 @@
+form	lemma	xpos	upos	deprel	count
+중요하다	중요+하+다	ncps+xsm+ef	VERB	conj	4
+중요하다	중요+하+다	ncps+xsm+ef	VERB	root	25
+중요하다	중요하+다	paa+ef	ADJ	conj	4
+중요하다	중요하+다	paa+ef	ADJ	root	4
+중요한	중요+하+ㄴ	ncps+xsm+etm	VERB	amod	197
+중요한	중요+하+ㄴ	ncps+xsm+etm	VERB	conj	4
+중요한	중요+하+ㄴ	ncps+xsm+etm	VERB	root	4
+중요한	중요하+ㄴ	paa+etm	ADJ	amod	6
